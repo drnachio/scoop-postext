@@ -1,12 +1,12 @@
 {
-    "version": "1.107.1",
+    "version": "1.108.0",
     "description": "Typeset books from Markdown: PDF, HTML, EPUB, page images and Word. One self-contained executable: the postext engine, its PDF, EPUB, HTML and Word writers, fonts and print profiles.",
     "homepage": "https://postext.dev/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/drnachio/postext/releases/download/v1.107.1/postext-windows-x64.exe#/postext.exe",
-            "hash": "4885d290464a0d42feff9217465243e65c0223aa1b24eafae763701afcd57627"
+            "url": "https://github.com/drnachio/postext/releases/download/v1.108.0/postext-windows-x64.exe#/postext.exe",
+            "hash": "8426111c67289d1ab42de19390f1993caeeced92f2a6168802ed37dbb7a13aa2"
         }
     },
     "bin": "postext.exe",
